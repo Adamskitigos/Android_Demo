@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MathQuiz</string>
+    <string name="txt_generate">Générer</string>
+    <string name="txt_resultat_placeholder">Résultat ici</string>
+    <string name="btn_plus">+</string>
+    <string name="btn_minus">-</string>
+    <string name="btn_multiply">x</string>
+    <string name="txt_operation">Opération</string>
+</resources>
